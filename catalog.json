@@ -1,0 +1,23 @@
+{
+  "type": "Catalog",
+  "id": "water_env_catalog",
+  "stac_version": "1.0.0",
+  "description": "\u4ee5 MPC \u641c\u5c0b\u53d6\u5f97\u7684 Sentinel-2 L2A \u5f71\u50cf\uff082024-11\uff0c\u53f0\u4e2d\u6d77\u7dda\u793a\u7bc4\uff09\uff0c\u6574\u7406\u70ba\u500b\u4eba STAC \u76ee\u9304",
+  "links": [
+    {
+      "rel": "root",
+      "href": "./catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "./s2_l2a_2024-11/collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "/Users/apple/Documents/research/my_stac/catalog.json",
+      "type": "application/json"
+    }
+  ]
+}

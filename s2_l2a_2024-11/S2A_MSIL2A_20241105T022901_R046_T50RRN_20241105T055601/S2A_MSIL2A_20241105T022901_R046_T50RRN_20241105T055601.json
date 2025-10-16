@@ -1,0 +1,728 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "id": "S2A_MSIL2A_20241105T022901_R046_T50RRN_20241105T055601",
+  "properties": {
+    "datetime": "2024-11-05T02:29:01.024000Z",
+    "platform": "Sentinel-2A",
+    "proj:epsg": 32650,
+    "instruments": [
+      "msi"
+    ],
+    "s2:mgrs_tile": "50RRN",
+    "constellation": "Sentinel 2",
+    "s2:granule_id": "S2A_OPER_MSI_L2A_TL_2APS_20241105T055601_A048949_T50RRN_N05.11",
+    "eo:cloud_cover": 66.468835,
+    "s2:datatake_id": "GS2A_20241105T022901_048949_N05.11",
+    "s2:product_uri": "S2A_MSIL2A_20241105T022901_N0511_R046_T50RRN_20241105T055601.SAFE",
+    "s2:datastrip_id": "S2A_OPER_MSI_L2A_DS_2APS_20241105T055601_S20241105T022856_N05.11",
+    "s2:product_type": "S2MSI2A",
+    "sat:orbit_state": "descending",
+    "s2:datatake_type": "INS-NOBS",
+    "s2:generation_time": "2024-11-05T05:56:01.000000Z",
+    "sat:relative_orbit": 46,
+    "s2:water_percentage": 24.811324,
+    "s2:mean_solar_zenith": 43.1894095877309,
+    "s2:mean_solar_azimuth": 158.411641364564,
+    "s2:processing_baseline": "05.11",
+    "s2:snow_ice_percentage": 0.0,
+    "s2:vegetation_percentage": 5.642257,
+    "s2:thin_cirrus_percentage": 4.219326,
+    "s2:cloud_shadow_percentage": 0.192186,
+    "s2:nodata_pixel_percentage": 0.0,
+    "s2:unclassified_percentage": 0.869254,
+    "s2:not_vegetated_percentage": 1.844045,
+    "s2:degraded_msi_data_percentage": 0.0011,
+    "s2:high_proba_clouds_percentage": 36.839831,
+    "s2:reflectance_conversion_factor": 1.01584670099728,
+    "s2:medium_proba_clouds_percentage": 25.409681,
+    "s2:saturated_defective_pixel_percentage": 0.0
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          119.9788481,
+          25.2866352
+        ],
+        [
+          121.0672962,
+          25.2606196
+        ],
+        [
+          121.0351527,
+          24.2714638
+        ],
+        [
+          119.9552702,
+          24.2963291
+        ],
+        [
+          119.9788481,
+          25.2866352
+        ]
+      ]
+    ]
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "license",
+      "href": "https://sentinel.esa.int/documents/247904/690755/Sentinel_Data_Legal_Notice"
+    },
+    {
+      "rel": "preview",
+      "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map?collection=sentinel-2-l2a&item=S2A_MSIL2A_20241105T022901_R046_T50RRN_20241105T055601",
+      "type": "text/html",
+      "title": "Map of item"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../collection.json",
+      "type": "application/json"
+    }
+  ],
+  "assets": {
+    "AOT": {
+      "href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/50/R/RN/2024/11/05/S2A_MSIL2A_20241105T022901_N0511_R046_T50RRN_20241105T055601.SAFE/GRANULE/L2A_T50RRN_A048949_20241105T022856/IMG_DATA/R10m/T50RRN_20241105T022901_AOT_10m.tif?st=2025-09-07T05%3A42%3A47Z&se=2025-09-08T06%3A27%3A47Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2025-09-08T01%3A39%3A44Z&ske=2025-09-15T01%3A39%3A44Z&sks=b&skv=2025-07-05&sig=ddrT%2BeQAqEyZDlLdWyqzRA861lPpjLURwy5LRaCFTog%3D",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "Aerosol optical thickness (AOT)",
+      "proj:bbox": [
+        799980.0,
+        2690220.0,
+        909780.0,
+        2800020.0
+      ],
+      "proj:shape": [
+        10980,
+        10980
+      ],
+      "proj:transform": [
+        10.0,
+        0.0,
+        799980.0,
+        0.0,
+        -10.0,
+        2800020.0
+      ],
+      "gsd": 10.0,
+      "roles": [
+        "data"
+      ]
+    },
+    "B01": {
+      "href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/50/R/RN/2024/11/05/S2A_MSIL2A_20241105T022901_N0511_R046_T50RRN_20241105T055601.SAFE/GRANULE/L2A_T50RRN_A048949_20241105T022856/IMG_DATA/R60m/T50RRN_20241105T022901_B01_60m.tif?st=2025-09-07T05%3A42%3A47Z&se=2025-09-08T06%3A27%3A47Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2025-09-08T01%3A39%3A44Z&ske=2025-09-15T01%3A39%3A44Z&sks=b&skv=2025-07-05&sig=ddrT%2BeQAqEyZDlLdWyqzRA861lPpjLURwy5LRaCFTog%3D",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "Band 1 - Coastal aerosol - 60m",
+      "proj:bbox": [
+        799980.0,
+        2690220.0,
+        909780.0,
+        2800020.0
+      ],
+      "proj:shape": [
+        1830,
+        1830
+      ],
+      "proj:transform": [
+        60.0,
+        0.0,
+        799980.0,
+        0.0,
+        -60.0,
+        2800020.0
+      ],
+      "gsd": 60.0,
+      "eo:bands": [
+        {
+          "name": "B01",
+          "common_name": "coastal",
+          "description": "Band 1 - Coastal aerosol",
+          "center_wavelength": 0.443,
+          "full_width_half_max": 0.027
+        }
+      ],
+      "roles": [
+        "data"
+      ]
+    },
+    "B02": {
+      "href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/50/R/RN/2024/11/05/S2A_MSIL2A_20241105T022901_N0511_R046_T50RRN_20241105T055601.SAFE/GRANULE/L2A_T50RRN_A048949_20241105T022856/IMG_DATA/R10m/T50RRN_20241105T022901_B02_10m.tif?st=2025-09-07T05%3A42%3A47Z&se=2025-09-08T06%3A27%3A47Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2025-09-08T01%3A39%3A44Z&ske=2025-09-15T01%3A39%3A44Z&sks=b&skv=2025-07-05&sig=ddrT%2BeQAqEyZDlLdWyqzRA861lPpjLURwy5LRaCFTog%3D",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "Band 2 - Blue - 10m",
+      "proj:bbox": [
+        799980.0,
+        2690220.0,
+        909780.0,
+        2800020.0
+      ],
+      "proj:shape": [
+        10980,
+        10980
+      ],
+      "proj:transform": [
+        10.0,
+        0.0,
+        799980.0,
+        0.0,
+        -10.0,
+        2800020.0
+      ],
+      "gsd": 10.0,
+      "eo:bands": [
+        {
+          "name": "B02",
+          "common_name": "blue",
+          "description": "Band 2 - Blue",
+          "center_wavelength": 0.49,
+          "full_width_half_max": 0.098
+        }
+      ],
+      "roles": [
+        "data"
+      ]
+    },
+    "B03": {
+      "href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/50/R/RN/2024/11/05/S2A_MSIL2A_20241105T022901_N0511_R046_T50RRN_20241105T055601.SAFE/GRANULE/L2A_T50RRN_A048949_20241105T022856/IMG_DATA/R10m/T50RRN_20241105T022901_B03_10m.tif?st=2025-09-07T05%3A42%3A47Z&se=2025-09-08T06%3A27%3A47Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2025-09-08T01%3A39%3A44Z&ske=2025-09-15T01%3A39%3A44Z&sks=b&skv=2025-07-05&sig=ddrT%2BeQAqEyZDlLdWyqzRA861lPpjLURwy5LRaCFTog%3D",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "Band 3 - Green - 10m",
+      "proj:bbox": [
+        799980.0,
+        2690220.0,
+        909780.0,
+        2800020.0
+      ],
+      "proj:shape": [
+        10980,
+        10980
+      ],
+      "proj:transform": [
+        10.0,
+        0.0,
+        799980.0,
+        0.0,
+        -10.0,
+        2800020.0
+      ],
+      "gsd": 10.0,
+      "eo:bands": [
+        {
+          "name": "B03",
+          "common_name": "green",
+          "description": "Band 3 - Green",
+          "center_wavelength": 0.56,
+          "full_width_half_max": 0.045
+        }
+      ],
+      "roles": [
+        "data"
+      ]
+    },
+    "B04": {
+      "href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/50/R/RN/2024/11/05/S2A_MSIL2A_20241105T022901_N0511_R046_T50RRN_20241105T055601.SAFE/GRANULE/L2A_T50RRN_A048949_20241105T022856/IMG_DATA/R10m/T50RRN_20241105T022901_B04_10m.tif?st=2025-09-07T05%3A42%3A47Z&se=2025-09-08T06%3A27%3A47Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2025-09-08T01%3A39%3A44Z&ske=2025-09-15T01%3A39%3A44Z&sks=b&skv=2025-07-05&sig=ddrT%2BeQAqEyZDlLdWyqzRA861lPpjLURwy5LRaCFTog%3D",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "Band 4 - Red - 10m",
+      "proj:bbox": [
+        799980.0,
+        2690220.0,
+        909780.0,
+        2800020.0
+      ],
+      "proj:shape": [
+        10980,
+        10980
+      ],
+      "proj:transform": [
+        10.0,
+        0.0,
+        799980.0,
+        0.0,
+        -10.0,
+        2800020.0
+      ],
+      "gsd": 10.0,
+      "eo:bands": [
+        {
+          "name": "B04",
+          "common_name": "red",
+          "description": "Band 4 - Red",
+          "center_wavelength": 0.665,
+          "full_width_half_max": 0.038
+        }
+      ],
+      "roles": [
+        "data"
+      ]
+    },
+    "B05": {
+      "href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/50/R/RN/2024/11/05/S2A_MSIL2A_20241105T022901_N0511_R046_T50RRN_20241105T055601.SAFE/GRANULE/L2A_T50RRN_A048949_20241105T022856/IMG_DATA/R20m/T50RRN_20241105T022901_B05_20m.tif?st=2025-09-07T05%3A42%3A47Z&se=2025-09-08T06%3A27%3A47Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2025-09-08T01%3A39%3A44Z&ske=2025-09-15T01%3A39%3A44Z&sks=b&skv=2025-07-05&sig=ddrT%2BeQAqEyZDlLdWyqzRA861lPpjLURwy5LRaCFTog%3D",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "Band 5 - Vegetation red edge 1 - 20m",
+      "proj:bbox": [
+        799980.0,
+        2690220.0,
+        909780.0,
+        2800020.0
+      ],
+      "proj:shape": [
+        5490,
+        5490
+      ],
+      "proj:transform": [
+        20.0,
+        0.0,
+        799980.0,
+        0.0,
+        -20.0,
+        2800020.0
+      ],
+      "gsd": 20.0,
+      "eo:bands": [
+        {
+          "name": "B05",
+          "common_name": "rededge",
+          "description": "Band 5 - Vegetation red edge 1",
+          "center_wavelength": 0.704,
+          "full_width_half_max": 0.019
+        }
+      ],
+      "roles": [
+        "data"
+      ]
+    },
+    "B06": {
+      "href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/50/R/RN/2024/11/05/S2A_MSIL2A_20241105T022901_N0511_R046_T50RRN_20241105T055601.SAFE/GRANULE/L2A_T50RRN_A048949_20241105T022856/IMG_DATA/R20m/T50RRN_20241105T022901_B06_20m.tif?st=2025-09-07T05%3A42%3A47Z&se=2025-09-08T06%3A27%3A47Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2025-09-08T01%3A39%3A44Z&ske=2025-09-15T01%3A39%3A44Z&sks=b&skv=2025-07-05&sig=ddrT%2BeQAqEyZDlLdWyqzRA861lPpjLURwy5LRaCFTog%3D",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "Band 6 - Vegetation red edge 2 - 20m",
+      "proj:bbox": [
+        799980.0,
+        2690220.0,
+        909780.0,
+        2800020.0
+      ],
+      "proj:shape": [
+        5490,
+        5490
+      ],
+      "proj:transform": [
+        20.0,
+        0.0,
+        799980.0,
+        0.0,
+        -20.0,
+        2800020.0
+      ],
+      "gsd": 20.0,
+      "eo:bands": [
+        {
+          "name": "B06",
+          "common_name": "rededge",
+          "description": "Band 6 - Vegetation red edge 2",
+          "center_wavelength": 0.74,
+          "full_width_half_max": 0.018
+        }
+      ],
+      "roles": [
+        "data"
+      ]
+    },
+    "B07": {
+      "href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/50/R/RN/2024/11/05/S2A_MSIL2A_20241105T022901_N0511_R046_T50RRN_20241105T055601.SAFE/GRANULE/L2A_T50RRN_A048949_20241105T022856/IMG_DATA/R20m/T50RRN_20241105T022901_B07_20m.tif?st=2025-09-07T05%3A42%3A47Z&se=2025-09-08T06%3A27%3A47Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2025-09-08T01%3A39%3A44Z&ske=2025-09-15T01%3A39%3A44Z&sks=b&skv=2025-07-05&sig=ddrT%2BeQAqEyZDlLdWyqzRA861lPpjLURwy5LRaCFTog%3D",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "Band 7 - Vegetation red edge 3 - 20m",
+      "proj:bbox": [
+        799980.0,
+        2690220.0,
+        909780.0,
+        2800020.0
+      ],
+      "proj:shape": [
+        5490,
+        5490
+      ],
+      "proj:transform": [
+        20.0,
+        0.0,
+        799980.0,
+        0.0,
+        -20.0,
+        2800020.0
+      ],
+      "gsd": 20.0,
+      "eo:bands": [
+        {
+          "name": "B07",
+          "common_name": "rededge",
+          "description": "Band 7 - Vegetation red edge 3",
+          "center_wavelength": 0.783,
+          "full_width_half_max": 0.028
+        }
+      ],
+      "roles": [
+        "data"
+      ]
+    },
+    "B08": {
+      "href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/50/R/RN/2024/11/05/S2A_MSIL2A_20241105T022901_N0511_R046_T50RRN_20241105T055601.SAFE/GRANULE/L2A_T50RRN_A048949_20241105T022856/IMG_DATA/R10m/T50RRN_20241105T022901_B08_10m.tif?st=2025-09-07T05%3A42%3A47Z&se=2025-09-08T06%3A27%3A47Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2025-09-08T01%3A39%3A44Z&ske=2025-09-15T01%3A39%3A44Z&sks=b&skv=2025-07-05&sig=ddrT%2BeQAqEyZDlLdWyqzRA861lPpjLURwy5LRaCFTog%3D",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "Band 8 - NIR - 10m",
+      "proj:bbox": [
+        799980.0,
+        2690220.0,
+        909780.0,
+        2800020.0
+      ],
+      "proj:shape": [
+        10980,
+        10980
+      ],
+      "proj:transform": [
+        10.0,
+        0.0,
+        799980.0,
+        0.0,
+        -10.0,
+        2800020.0
+      ],
+      "gsd": 10.0,
+      "eo:bands": [
+        {
+          "name": "B08",
+          "common_name": "nir",
+          "description": "Band 8 - NIR",
+          "center_wavelength": 0.842,
+          "full_width_half_max": 0.145
+        }
+      ],
+      "roles": [
+        "data"
+      ]
+    },
+    "B09": {
+      "href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/50/R/RN/2024/11/05/S2A_MSIL2A_20241105T022901_N0511_R046_T50RRN_20241105T055601.SAFE/GRANULE/L2A_T50RRN_A048949_20241105T022856/IMG_DATA/R60m/T50RRN_20241105T022901_B09_60m.tif?st=2025-09-07T05%3A42%3A47Z&se=2025-09-08T06%3A27%3A47Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2025-09-08T01%3A39%3A44Z&ske=2025-09-15T01%3A39%3A44Z&sks=b&skv=2025-07-05&sig=ddrT%2BeQAqEyZDlLdWyqzRA861lPpjLURwy5LRaCFTog%3D",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "Band 9 - Water vapor - 60m",
+      "proj:bbox": [
+        799980.0,
+        2690220.0,
+        909780.0,
+        2800020.0
+      ],
+      "proj:shape": [
+        1830,
+        1830
+      ],
+      "proj:transform": [
+        60.0,
+        0.0,
+        799980.0,
+        0.0,
+        -60.0,
+        2800020.0
+      ],
+      "gsd": 60.0,
+      "eo:bands": [
+        {
+          "name": "B09",
+          "description": "Band 9 - Water vapor",
+          "center_wavelength": 0.945,
+          "full_width_half_max": 0.026
+        }
+      ],
+      "roles": [
+        "data"
+      ]
+    },
+    "B11": {
+      "href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/50/R/RN/2024/11/05/S2A_MSIL2A_20241105T022901_N0511_R046_T50RRN_20241105T055601.SAFE/GRANULE/L2A_T50RRN_A048949_20241105T022856/IMG_DATA/R20m/T50RRN_20241105T022901_B11_20m.tif?st=2025-09-07T05%3A42%3A47Z&se=2025-09-08T06%3A27%3A47Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2025-09-08T01%3A39%3A44Z&ske=2025-09-15T01%3A39%3A44Z&sks=b&skv=2025-07-05&sig=ddrT%2BeQAqEyZDlLdWyqzRA861lPpjLURwy5LRaCFTog%3D",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "Band 11 - SWIR (1.6) - 20m",
+      "proj:bbox": [
+        799980.0,
+        2690220.0,
+        909780.0,
+        2800020.0
+      ],
+      "proj:shape": [
+        5490,
+        5490
+      ],
+      "proj:transform": [
+        20.0,
+        0.0,
+        799980.0,
+        0.0,
+        -20.0,
+        2800020.0
+      ],
+      "gsd": 20.0,
+      "eo:bands": [
+        {
+          "name": "B11",
+          "common_name": "swir16",
+          "description": "Band 11 - SWIR (1.6)",
+          "center_wavelength": 1.61,
+          "full_width_half_max": 0.143
+        }
+      ],
+      "roles": [
+        "data"
+      ]
+    },
+    "B12": {
+      "href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/50/R/RN/2024/11/05/S2A_MSIL2A_20241105T022901_N0511_R046_T50RRN_20241105T055601.SAFE/GRANULE/L2A_T50RRN_A048949_20241105T022856/IMG_DATA/R20m/T50RRN_20241105T022901_B12_20m.tif?st=2025-09-07T05%3A42%3A47Z&se=2025-09-08T06%3A27%3A47Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2025-09-08T01%3A39%3A44Z&ske=2025-09-15T01%3A39%3A44Z&sks=b&skv=2025-07-05&sig=ddrT%2BeQAqEyZDlLdWyqzRA861lPpjLURwy5LRaCFTog%3D",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "Band 12 - SWIR (2.2) - 20m",
+      "proj:bbox": [
+        799980.0,
+        2690220.0,
+        909780.0,
+        2800020.0
+      ],
+      "proj:shape": [
+        5490,
+        5490
+      ],
+      "proj:transform": [
+        20.0,
+        0.0,
+        799980.0,
+        0.0,
+        -20.0,
+        2800020.0
+      ],
+      "gsd": 20.0,
+      "eo:bands": [
+        {
+          "name": "B12",
+          "common_name": "swir22",
+          "description": "Band 12 - SWIR (2.2)",
+          "center_wavelength": 2.19,
+          "full_width_half_max": 0.242
+        }
+      ],
+      "roles": [
+        "data"
+      ]
+    },
+    "B8A": {
+      "href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/50/R/RN/2024/11/05/S2A_MSIL2A_20241105T022901_N0511_R046_T50RRN_20241105T055601.SAFE/GRANULE/L2A_T50RRN_A048949_20241105T022856/IMG_DATA/R20m/T50RRN_20241105T022901_B8A_20m.tif?st=2025-09-07T05%3A42%3A47Z&se=2025-09-08T06%3A27%3A47Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2025-09-08T01%3A39%3A44Z&ske=2025-09-15T01%3A39%3A44Z&sks=b&skv=2025-07-05&sig=ddrT%2BeQAqEyZDlLdWyqzRA861lPpjLURwy5LRaCFTog%3D",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "Band 8A - Vegetation red edge 4 - 20m",
+      "proj:bbox": [
+        799980.0,
+        2690220.0,
+        909780.0,
+        2800020.0
+      ],
+      "proj:shape": [
+        5490,
+        5490
+      ],
+      "proj:transform": [
+        20.0,
+        0.0,
+        799980.0,
+        0.0,
+        -20.0,
+        2800020.0
+      ],
+      "gsd": 20.0,
+      "eo:bands": [
+        {
+          "name": "B8A",
+          "common_name": "rededge",
+          "description": "Band 8A - Vegetation red edge 4",
+          "center_wavelength": 0.865,
+          "full_width_half_max": 0.033
+        }
+      ],
+      "roles": [
+        "data"
+      ]
+    },
+    "SCL": {
+      "href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/50/R/RN/2024/11/05/S2A_MSIL2A_20241105T022901_N0511_R046_T50RRN_20241105T055601.SAFE/GRANULE/L2A_T50RRN_A048949_20241105T022856/IMG_DATA/R20m/T50RRN_20241105T022901_SCL_20m.tif?st=2025-09-07T05%3A42%3A47Z&se=2025-09-08T06%3A27%3A47Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2025-09-08T01%3A39%3A44Z&ske=2025-09-15T01%3A39%3A44Z&sks=b&skv=2025-07-05&sig=ddrT%2BeQAqEyZDlLdWyqzRA861lPpjLURwy5LRaCFTog%3D",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "Scene classfication map (SCL)",
+      "proj:bbox": [
+        799980.0,
+        2690220.0,
+        909780.0,
+        2800020.0
+      ],
+      "proj:shape": [
+        5490,
+        5490
+      ],
+      "proj:transform": [
+        20.0,
+        0.0,
+        799980.0,
+        0.0,
+        -20.0,
+        2800020.0
+      ],
+      "gsd": 20.0,
+      "roles": [
+        "data"
+      ]
+    },
+    "WVP": {
+      "href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/50/R/RN/2024/11/05/S2A_MSIL2A_20241105T022901_N0511_R046_T50RRN_20241105T055601.SAFE/GRANULE/L2A_T50RRN_A048949_20241105T022856/IMG_DATA/R10m/T50RRN_20241105T022901_WVP_10m.tif?st=2025-09-07T05%3A42%3A47Z&se=2025-09-08T06%3A27%3A47Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2025-09-08T01%3A39%3A44Z&ske=2025-09-15T01%3A39%3A44Z&sks=b&skv=2025-07-05&sig=ddrT%2BeQAqEyZDlLdWyqzRA861lPpjLURwy5LRaCFTog%3D",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "Water vapour (WVP)",
+      "proj:bbox": [
+        799980.0,
+        2690220.0,
+        909780.0,
+        2800020.0
+      ],
+      "proj:shape": [
+        10980,
+        10980
+      ],
+      "proj:transform": [
+        10.0,
+        0.0,
+        799980.0,
+        0.0,
+        -10.0,
+        2800020.0
+      ],
+      "gsd": 10.0,
+      "roles": [
+        "data"
+      ]
+    },
+    "visual": {
+      "href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/50/R/RN/2024/11/05/S2A_MSIL2A_20241105T022901_N0511_R046_T50RRN_20241105T055601.SAFE/GRANULE/L2A_T50RRN_A048949_20241105T022856/IMG_DATA/R10m/T50RRN_20241105T022901_TCI_10m.tif?st=2025-09-07T05%3A42%3A47Z&se=2025-09-08T06%3A27%3A47Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2025-09-08T01%3A39%3A44Z&ske=2025-09-15T01%3A39%3A44Z&sks=b&skv=2025-07-05&sig=ddrT%2BeQAqEyZDlLdWyqzRA861lPpjLURwy5LRaCFTog%3D",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "True color image",
+      "proj:bbox": [
+        799980.0,
+        2690220.0,
+        909780.0,
+        2800020.0
+      ],
+      "proj:shape": [
+        10980,
+        10980
+      ],
+      "proj:transform": [
+        10.0,
+        0.0,
+        799980.0,
+        0.0,
+        -10.0,
+        2800020.0
+      ],
+      "gsd": 10.0,
+      "eo:bands": [
+        {
+          "name": "B04",
+          "common_name": "red",
+          "description": "Band 4 - Red",
+          "center_wavelength": 0.665,
+          "full_width_half_max": 0.038
+        },
+        {
+          "name": "B03",
+          "common_name": "green",
+          "description": "Band 3 - Green",
+          "center_wavelength": 0.56,
+          "full_width_half_max": 0.045
+        },
+        {
+          "name": "B02",
+          "common_name": "blue",
+          "description": "Band 2 - Blue",
+          "center_wavelength": 0.49,
+          "full_width_half_max": 0.098
+        }
+      ],
+      "roles": [
+        "data"
+      ]
+    },
+    "safe-manifest": {
+      "href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/50/R/RN/2024/11/05/S2A_MSIL2A_20241105T022901_N0511_R046_T50RRN_20241105T055601.SAFE/manifest.safe?st=2025-09-07T05%3A42%3A47Z&se=2025-09-08T06%3A27%3A47Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2025-09-08T01%3A39%3A44Z&ske=2025-09-15T01%3A39%3A44Z&sks=b&skv=2025-07-05&sig=ddrT%2BeQAqEyZDlLdWyqzRA861lPpjLURwy5LRaCFTog%3D",
+      "type": "application/xml",
+      "title": "SAFE manifest",
+      "roles": [
+        "metadata"
+      ]
+    },
+    "granule-metadata": {
+      "href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/50/R/RN/2024/11/05/S2A_MSIL2A_20241105T022901_N0511_R046_T50RRN_20241105T055601.SAFE/GRANULE/L2A_T50RRN_A048949_20241105T022856/MTD_TL.xml?st=2025-09-07T05%3A42%3A47Z&se=2025-09-08T06%3A27%3A47Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2025-09-08T01%3A39%3A44Z&ske=2025-09-15T01%3A39%3A44Z&sks=b&skv=2025-07-05&sig=ddrT%2BeQAqEyZDlLdWyqzRA861lPpjLURwy5LRaCFTog%3D",
+      "type": "application/xml",
+      "title": "Granule metadata",
+      "roles": [
+        "metadata"
+      ]
+    },
+    "inspire-metadata": {
+      "href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/50/R/RN/2024/11/05/S2A_MSIL2A_20241105T022901_N0511_R046_T50RRN_20241105T055601.SAFE/INSPIRE.xml?st=2025-09-07T05%3A42%3A47Z&se=2025-09-08T06%3A27%3A47Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2025-09-08T01%3A39%3A44Z&ske=2025-09-15T01%3A39%3A44Z&sks=b&skv=2025-07-05&sig=ddrT%2BeQAqEyZDlLdWyqzRA861lPpjLURwy5LRaCFTog%3D",
+      "type": "application/xml",
+      "title": "INSPIRE metadata",
+      "roles": [
+        "metadata"
+      ]
+    },
+    "product-metadata": {
+      "href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/50/R/RN/2024/11/05/S2A_MSIL2A_20241105T022901_N0511_R046_T50RRN_20241105T055601.SAFE/MTD_MSIL2A.xml?st=2025-09-07T05%3A42%3A47Z&se=2025-09-08T06%3A27%3A47Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2025-09-08T01%3A39%3A44Z&ske=2025-09-15T01%3A39%3A44Z&sks=b&skv=2025-07-05&sig=ddrT%2BeQAqEyZDlLdWyqzRA861lPpjLURwy5LRaCFTog%3D",
+      "type": "application/xml",
+      "title": "Product metadata",
+      "roles": [
+        "metadata"
+      ]
+    },
+    "datastrip-metadata": {
+      "href": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/50/R/RN/2024/11/05/S2A_MSIL2A_20241105T022901_N0511_R046_T50RRN_20241105T055601.SAFE/DATASTRIP/DS_2APS_20241105T055601_S20241105T022856/MTD_DS.xml?st=2025-09-07T05%3A42%3A47Z&se=2025-09-08T06%3A27%3A47Z&sp=rl&sv=2025-07-05&sr=c&skoid=9c8ff44a-6a2c-4dfb-b298-1c9212f64d9a&sktid=72f988bf-86f1-41af-91ab-2d7cd011db47&skt=2025-09-08T01%3A39%3A44Z&ske=2025-09-15T01%3A39%3A44Z&sks=b&skv=2025-07-05&sig=ddrT%2BeQAqEyZDlLdWyqzRA861lPpjLURwy5LRaCFTog%3D",
+      "type": "application/xml",
+      "title": "Datastrip metadata",
+      "roles": [
+        "metadata"
+      ]
+    },
+    "tilejson": {
+      "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json?collection=sentinel-2-l2a&item=S2A_MSIL2A_20241105T022901_R046_T50RRN_20241105T055601&assets=visual&asset_bidx=visual%7C1%2C2%2C3&nodata=0&format=png",
+      "type": "application/json",
+      "title": "TileJSON with default rendering",
+      "roles": [
+        "tiles"
+      ]
+    },
+    "rendered_preview": {
+      "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=sentinel-2-l2a&item=S2A_MSIL2A_20241105T022901_R046_T50RRN_20241105T055601&assets=visual&asset_bidx=visual%7C1%2C2%2C3&nodata=0&format=png",
+      "type": "image/png",
+      "title": "Rendered preview",
+      "rel": "preview",
+      "roles": [
+        "overview"
+      ]
+    }
+  },
+  "bbox": [
+    119.9552702,
+    24.2714638,
+    121.0672962,
+    25.2866352
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/sat/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.0.0/schema.json"
+  ],
+  "collection": "s2_l2a_2024-11"
+}

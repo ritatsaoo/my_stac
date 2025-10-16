@@ -1,0 +1,104 @@
+{
+  "type": "Collection",
+  "id": "s2_l2a_2024-11",
+  "stac_version": "1.0.0",
+  "description": "2024/11 Sentinel-2 L2A\uff08MPC\uff09\u5728\u53f0\u7063\u4e2d\u90e8\u793a\u7bc4\u5340\u7684\u5b50\u96c6\u5408",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./S2B_MSIL2A_20241130T022949_R046_T51QTG_20241130T041510/S2B_MSIL2A_20241130T022949_R046_T51QTG_20241130T041510.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./S2B_MSIL2A_20241130T022949_R046_T50RRN_20241130T041510/S2B_MSIL2A_20241130T022949_R046_T50RRN_20241130T041510.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./S2B_MSIL2A_20241130T022949_R046_T50QRM_20241130T041510/S2B_MSIL2A_20241130T022949_R046_T50QRM_20241130T041510.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./S2A_MSIL2A_20241125T023031_R046_T51QTG_20241125T055550/S2A_MSIL2A_20241125T023031_R046_T51QTG_20241125T055550.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./S2A_MSIL2A_20241125T023031_R046_T50RRN_20241125T055550/S2A_MSIL2A_20241125T023031_R046_T50RRN_20241125T055550.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./S2A_MSIL2A_20241125T023031_R046_T50QRM_20241125T055550/S2A_MSIL2A_20241125T023031_R046_T50QRM_20241125T055550.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./S2B_MSIL2A_20241110T022829_R046_T51QTG_20241110T044010/S2B_MSIL2A_20241110T022829_R046_T51QTG_20241110T044010.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./S2B_MSIL2A_20241110T022829_R046_T51QTG_20241110T042416/S2B_MSIL2A_20241110T022829_R046_T51QTG_20241110T042416.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./S2B_MSIL2A_20241110T022829_R046_T50QRM_20241110T044010/S2B_MSIL2A_20241110T022829_R046_T50QRM_20241110T044010.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./S2B_MSIL2A_20241110T022829_R046_T50QRM_20241110T042416/S2B_MSIL2A_20241110T022829_R046_T50QRM_20241110T042416.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./S2A_MSIL2A_20241105T022901_R046_T51QTG_20241105T055601/S2A_MSIL2A_20241105T022901_R046_T51QTG_20241105T055601.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./S2A_MSIL2A_20241105T022901_R046_T50RRN_20241105T055601/S2A_MSIL2A_20241105T022901_R046_T50RRN_20241105T055601.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./S2A_MSIL2A_20241105T022901_R046_T50QRM_20241105T055601/S2A_MSIL2A_20241105T022901_R046_T50QRM_20241105T055601.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          119.9348686,
+          23.370268,
+          121.1384076,
+          25.2866352
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2024-11-05T02:29:01.024000Z",
+          "2024-11-30T02:29:49.024000Z"
+        ]
+      ]
+    }
+  },
+  "license": "proprietary"
+}
